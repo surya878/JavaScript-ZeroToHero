@@ -1,0 +1,14 @@
+.heading{
+    color: blue;
+    text-decoration: line-through;
+    background-color: chartreuse;
+ 
+    }
+body{
+    background-color: burlywood;
+}
+
+button{
+    background-color: blueviolet;
+    color: wheat;
+}
